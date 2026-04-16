@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "27i6Wf1ptN8uJeGDc-FVX"
+uri = "file://artifacts/kavitas-kitchen/public/hero-banner.png"
+type = "image"
+title = "Hero banner image"
+
+[[generated]]
+id = "pPjf1LkjGWvbASVl3hPa4"
+uri = "file://artifacts/kavitas-kitchen/public/category-snacks.png"
+type = "image"
+title = "Category banner snacks"
+
+[[generated]]
+id = "NyMCvTMoN7HaA1RZ4Wyai"
+uri = "file://artifacts/kavitas-kitchen/public/category-sweets.png"
+type = "image"
+title = "Category banner sweets"
+
+[[generated]]
+id = "NpkhvYFnvDOp8miEz9fN8"
+uri = "file://artifacts/kavitas-kitchen/public/category-pickles.png"
+type = "image"
+title = "Category banner pickles"
+
+[[generated]]
+id = "VjefxiHot5QjWlUZtQ67h"
+uri = "file://artifacts/kavitas-kitchen/public/product-besan-laddoo.png"
+type = "image"
+title = "Product besan laddoo"
+
+[[generated]]
+id = "Y4YIdHvUNCE0slT-5rNbz"
+uri = "file://artifacts/kavitas-kitchen/public/product-mathari.png"
+type = "image"
+title = "Product mathari"
+
+[[generated]]
+id = "wbFa_MVS2Vfn094_7tTbp"
+uri = "file://artifacts/kavitas-kitchen/public/product-mango-pickle.png"
+type = "image"
+title = "Product mango pickle"
+
+[[generated]]
+id = "XrhR3xM8wqJFZALdtOTbx"
+uri = "file://artifacts/kavitas-kitchen/public/product-namak-pare.png"
+type = "image"
+title = "Product namak pare"
+
+[[generated]]
+id = "u5yYz15DuLcng3IezJ1LK"
+uri = "file://artifacts/kavitas-kitchen/public/product-shakkar-pare.png"
+type = "image"
+title = "Product shakkar pare"
+
+[[generated]]
+id = "RZre_7oG9Gu-msvmhaG6P"
+uri = "file://artifacts/kavitas-kitchen/public/product-gujiya.png"
+type = "image"
+title = "Product gujiya"
